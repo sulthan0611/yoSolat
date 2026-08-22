@@ -1,105 +1,103 @@
-# Kebijakan Privasi yoSolat
+# yoSolat Privacy Policy
 
-**Berlaku sejak:** 18 Agustus 2026
-**Aplikasi:** yoSolat (Android, paket `com.yosolat.yosolat`)
+**Effective:** 22 August 2026
+**App:** yoSolat (Android, package `com.yosolat.yosolat`)
 
-yoSolat adalah aplikasi ibadah yang dirancang untuk bekerja tanpa internet.
-Kami tidak memiliki server, tidak menyediakan pendaftaran akun, dan tidak
-mengumpulkan data Anda ke sistem kami sendiri. Dokumen ini menjelaskan data
-apa yang diproses di perangkat Anda, dan pihak ketiga apa saja yang terlibat.
+yoSolat is a worship app built to work without an internet connection. We run
+no servers, offer no account sign-up, and collect none of your data into any
+system of ours. This document explains what is processed on your device, and
+which third parties are involved.
 
 ---
 
-## 1. Data yang diproses di perangkat
+## 1. Data processed on your device
 
-| Data | Untuk apa | Di mana disimpan |
+| Data | What it is for | Where it is stored |
 |---|---|---|
-| Lokasi perkiraan/presisi (GPS) | Menghitung jadwal sholat dan arah kiblat | Hanya di perangkat Anda |
-| Nama kota / koordinat manual | Alternatif bila Anda memilih tidak memakai GPS | Hanya di perangkat Anda |
-| Preferensi ibadah | Metode hisab, mazhab, koreksi menit, sakelar adzan | Hanya di perangkat Anda |
-| Kemajuan penggunaan | Terakhir dibaca, penanda ayat, doa favorit, hitungan tasbih | Hanya di perangkat Anda |
-| Preferensi tampilan | Tema, bahasa, ukuran huruf | Hanya di perangkat Anda |
+| Approximate/precise location (GPS) | Calculating prayer times and the qibla direction | On your device only |
+| City name / manual coordinates | An alternative if you prefer not to use GPS | On your device only |
+| Worship preferences | Calculation method, madhab, minute adjustments, adhan switches | On your device only |
+| Usage progress | Last read position, verse bookmarks, favourite duas, tasbih counts | On your device only |
+| Display preferences | Theme, language, text size | On your device only |
 
-Semua data di atas disimpan dalam penyimpanan lokal aplikasi. Data tersebut
-**tidak dikirim ke kami**, tidak disinkronkan ke cloud, dan tidak dijual atau
-dibagikan kepada siapa pun.
+All of the above is kept in the app's local storage. It is **never sent to
+us**, never synced to any cloud, and never sold or shared with anyone.
 
-Menghapus aplikasi akan menghapus seluruh data ini dari perangkat Anda.
+Uninstalling the app removes all of this data from your device.
 
-## 2. Izin yang diminta
+## 2. Permissions requested
 
-| Izin | Alasan | Bila ditolak |
+| Permission | Why | If you decline |
 |---|---|---|
-| Lokasi | Menghitung jadwal sholat & arah kiblat sesuai posisi | Aplikasi tetap berjalan memakai lokasi tersimpan atau lokasi yang Anda isi manual |
-| Notifikasi | Menampilkan pengingat waktu sholat | Aplikasi tetap berjalan, tanpa pengingat |
-| Alarm presisi | Agar adzan berbunyi tepat waktu | Pengingat bisa tertunda |
-| Getar | Umpan balik tasbih dan kompas | Tidak ada getaran |
-| Internet | Memuat iklan dan mencari koordinat dari nama kota | Seluruh fitur inti tetap berjalan; iklan tidak muncul |
+| Location | Calculating prayer times and the qibla for where you are | The app keeps working, using a saved location or coordinates you enter yourself |
+| Notifications | Showing prayer time reminders | The app keeps working, without reminders |
+| Exact alarms | So the adhan sounds at the right moment | Reminders are still scheduled, but may arrive a few minutes late |
+| Vibration | Tasbih and compass feedback | No vibration |
+| Internet | Loading ads and looking up coordinates from a city name | Every core feature keeps working; no ads are shown |
 
-## 3. Layanan pihak ketiga
+## 3. Third-party services
 
 ### Google AdMob
 
-Aplikasi ini menampilkan iklan melalui Google AdMob. AdMob dan mitra
-periklanannya dapat mengumpulkan dan memproses data dari perangkat Anda —
-antara lain pengenal iklan perangkat, alamat IP, jenis perangkat, dan
-interaksi dengan iklan — untuk menayangkan serta mengukur iklan.
+This app shows ads through Google AdMob. AdMob and its advertising partners
+may collect and process data from your device — among other things your device
+advertising identifier, IP address, device type, and interactions with ads — in
+order to serve and measure advertising.
 
-Pemrosesan tersebut tunduk pada kebijakan Google, bukan kebijakan kami:
+That processing is governed by Google's policies, not ours:
 
-- Kebijakan Privasi Google: https://policies.google.com/privacy
-- Bagaimana Google menggunakan data dari situs/aplikasi mitra:
-  https://policies.google.com/technologies/partner-sites
-- Daftar mitra periklanan: ditampilkan di dalam formulir persetujuan aplikasi
+- Google Privacy Policy: <https://policies.google.com/privacy>
+- How Google uses data from sites and apps that use its services:
+  <https://policies.google.com/technologies/partner-sites>
+- List of advertising partners: shown inside the app's consent form
 
-Bila Anda berada di Wilayah Ekonomi Eropa, Inggris Raya, atau Swiss, aplikasi
-akan menampilkan formulir persetujuan sebelum iklan dipersonalisasi disajikan.
-Pilihan Anda dapat ditinjau ulang kapan saja melalui
-**Pengaturan → Iklan & privasi → Opsi privasi iklan**.
+If you are in the European Economic Area, the United Kingdom, or Switzerland,
+the app presents a consent form before any personalised advertising is served.
+You can revisit your choice at any time through **Settings → Ads & privacy →
+Ad privacy options**.
 
-Anda juga dapat mengatur ulang atau menghapus pengenal iklan lewat setelan
-Android: *Setelan → Google → Iklan*.
+You can also reset or delete your advertising identifier from Android settings:
+*Settings → Google → Ads*.
 
-### Layanan geocoding sistem
+### System geocoding service
 
-Bila Anda mencari lokasi dengan mengetik nama kota, atau saat aplikasi
-menerjemahkan koordinat menjadi nama kota, permintaan tersebut ditangani oleh
-layanan geocoding bawaan sistem operasi perangkat Anda. Kami tidak menyimpan
-hasil pencarian itu di luar perangkat Anda. Fitur ini opsional — Anda dapat
-mengisi koordinat secara manual tanpa jaringan sama sekali.
+When you look up a place by typing a city name, or when the app turns
+coordinates into a city name, that request is handled by the geocoding service
+built into your device's operating system. We do not store those results
+anywhere outside your device. The feature is optional — you can enter
+coordinates manually with no network at all.
 
-## 4. Isi Al-Qur'an, doa, dan audio
+## 4. Qur'an text, duas, and audio
 
-Seluruh teks Al-Qur'an, terjemahan, kumpulan doa, dan berkas suara adzan
-disertakan di dalam aplikasi. Membacanya tidak memerlukan koneksi internet dan
-tidak menghasilkan permintaan jaringan apa pun.
+The complete Qur'an text, its translations, the dua collection, and the adhan
+sound files are all bundled inside the app. Reading them requires no internet
+connection and generates no network requests whatsoever.
 
-## 5. Anak-anak
+## 5. Children
 
-yoSolat bukan aplikasi yang ditujukan untuk anak di bawah 13 tahun, dan kami
-tidak secara sengaja mengumpulkan data dari anak-anak.
+yoSolat is not directed at children under 13, and we do not knowingly collect
+data from children.
 
-## 6. Hak Anda
+## 6. Your rights
 
-Karena seluruh data hanya berada di perangkat Anda, Anda memegang kendali
-penuh:
+Because all data stays on your device, you remain fully in control:
 
-- **Menghapus data** — copot aplikasi, atau hapus datanya lewat setelan Android.
-- **Mencabut izin lokasi** — kapan saja lewat setelan Android; aplikasi tetap berfungsi.
-- **Menarik persetujuan iklan** — lewat Pengaturan → Iklan & privasi.
+- **Delete your data** — uninstall the app, or clear its data from Android settings.
+- **Revoke location access** — at any time from Android settings; the app keeps working.
+- **Withdraw advertising consent** — through Settings → Ads & privacy.
 
-## 7. Perubahan kebijakan
+## 7. Changes to this policy
 
-Bila kebijakan ini berubah, tanggal "Berlaku sejak" di atas akan diperbarui dan
-versi terbaru diterbitkan di alamat yang sama.
+If this policy changes, the "Effective" date above is updated and the revised
+version is published at the same address.
 
-## 8. Kontak
+## 8. Contact
 
-Pertanyaan mengenai kebijakan privasi ini dapat dikirim ke:
+Questions about this privacy policy can be sent to:
 
-> **sulthana672@gmail.com**
+> **<sulthana672@gmail.com>**
 
 ---
 
-*Dokumen ini juga tersedia dalam bahasa Inggris bila diperlukan untuk
-peninjauan Google Play.*
+*An Indonesian version of this document is kept alongside it at
+[`privacy-policy.id.md`](privacy-policy.id.md).*

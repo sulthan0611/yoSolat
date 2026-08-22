@@ -1,11 +1,17 @@
-# Kebijakan Privasi yoSolat
+# yoSolat Privacy Policy
 
-Repo ini hanya menampung kebijakan privasi aplikasi **yoSolat** agar bisa
-diterbitkan lewat GitHub Pages. Kode sumber aplikasinya tidak ada di sini.
+This repository holds nothing but the privacy policy for the **yoSolat** app,
+so that it can be published through GitHub Pages. The app's source code is not
+here.
 
-- Halaman terbit: https://sulthan0611.github.io/yoSolat/
-- Sumber Markdown: [`docs/privacy-policy.md`](docs/privacy-policy.md)
+- Published page: https://sulthan0611.github.io/yoSolat/
+- English source: [`docs/privacy-policy.md`](docs/privacy-policy.md)
+- Indonesian source: [`docs/privacy-policy.id.md`](docs/privacy-policy.id.md)
 
-Kebijakan ini dirujuk oleh Google AdMob dan Google Play Console, jadi
-halamannya harus tetap dapat diakses publik. Jangan menjadikan repo ini privat:
-GitHub Pages hanya berjalan di repo publik pada paket gratis.
+English is the published version, matching the Play Store listing language.
+`docs/index.html` is the rendered page; edit it together with the Markdown so
+the two never drift apart.
+
+This policy is referenced by Google AdMob and the Google Play Console, so the
+page must stay publicly reachable. Do not make this repository private: GitHub
+Pages only runs on public repositories on the free plan.
